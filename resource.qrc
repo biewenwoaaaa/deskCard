@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>images/mm_facetoface_collect_qrcode_1762184359530.png</file>
+        <file>images/logo.jpeg</file>
+    </qresource>
+</RCC>
